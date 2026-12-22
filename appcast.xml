@@ -6,6 +6,15 @@
 <description>Các bản cập nhật của Lười Edit</description>
 <language>vi</language>
 <item>
+    <title>Phiên bản 1.7</title>
+    <description><![CDATA[<ul><li>Khắc phục lỗi tổng hợp giọng VieNeu do thư viện tokenizers không tương thích.</li><li>Kiểm tra phiên bản thư viện để thiết lập lại VieNeu khi cần.</li></ul>]]></description>
+    <pubDate>Tue, 22 Dec 2026 09:39:50 GMT</pubDate>
+    <sparkle:version>7</sparkle:version>
+    <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+    <enclosure url="https://huggingface.co/lBamGl/luoi-edit-releases/resolve/aaaeb4208e36b8cb2431e64e358deac58b8ba8f4/Luoi-Edit-1.7.zip" length="200592982" type="application/octet-stream" sparkle:edSignature="+07wAht+U5P6A5dCWyQTMMCNq59rdU+7lZCpMTloU2ETUTW1vG4jfm6DkCOZ4xX9lezYK+Vb8yqVHK2yl9x5Dg==" />
+</item>
+<item>
     <title>Phiên bản 1.6</title>
     <description><![CDATA[<ul><li>Giao diện tối và màu tím đồng bộ.</li><li>Cập nhật màu timeline và hiển thị đỉnh sóng âm.</li><li>Giữ mật độ sóng âm khi phóng to hoặc thu nhỏ.</li></ul>]]></description>
     <pubDate>Mon, 21 Dec 2026 08:57:30 +0000</pubDate>
